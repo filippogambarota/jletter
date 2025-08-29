@@ -1,0 +1,58 @@
+%% ADAPTED FROM: https://www.overleaf.com/latex/templates/recommendation-letter-xjtu-fist/fgfrnhqhyntn
+
+%!TEX program = xelatex
+
+\PassOptionsToPackage{quiet}{fontspec}
+\documentclass[12pt,a4paper]{letter}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage[left=2.75cm, right=2.75cm, top=1.50cm, bottom=1.50cm]{geometry}
+\usepackage{tabularx}
+\usepackage{setspace}
+\usepackage{color}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage[colorlinks]{hyperref}
+\setlength{\parindent}{0pt} %Paragraph indentation
+\setlength{\parskip}{1em} %Vertical space between paragraphs
+\definecolor{unipd}{HTML}{$color$}
+\pagenumbering{gobble}
+
+
+\begin{document}
+	\begin{minipage}[c]{0.25\linewidth}
+			\centering
+			\includegraphics[height=3cm]{$header-logo$}
+			\vspace{-0.5em}
+	\end{minipage}
+\hfill
+    \begin{minipage}[c]{21.5em}
+        \raggedright
+        \footnotesize{\textbf{\textcolor{unipd}{$affiliation$}}} \\
+        \footnotesize{$university$} \\
+        \footnotesize{$address$}
+    \end{minipage}
+\vspace{3em}
+\rule{\linewidth}{1pt}
+\vspace{-3em}
+
+\hfill
+\begin{tabular}{l @{}}
+	$date$ \\
+\end{tabular}
+\vspace{2em}
+
+$body$
+
+\includegraphics[height=$signature-size$]{$signature$}\\
+
+\rule{5cm}{1pt} \\
+
+\small{\textbf{\textcolor{unipd}{$author$}}} \\
+\small{$role$}\\
+\small{$affiliation$} \\
+\small{$university$} \\
+\end{document}
